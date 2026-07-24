@@ -126,7 +126,7 @@ The manuscript and citation information will be updated after publication or whe
 
 ```bibtex
 @article{marcelo2026dacod,
-  title   = {DACOD: A Difficulty-Aware Camouflaged Object Detection Framework},
+  title   = {DACOD: A Difficulty-Aware Camouflaged Object Detection},
   author = {Marcelo, Jinky and Cordel, Macario and Ilao, Joel},
   journal = {Under review},
   year    = {2026}
