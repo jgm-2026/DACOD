@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use DACOD, please cite the associated paper."
+title: "DACOD: Difficulty-Aware Camouflaged Object Detection"
+type: software
+authors:
+  - family-names: "Marcelo"
+    given-names: "Jinky G."
+repository-code: "https://github.com/jgm-2026/DACOD"
+url: "https://github.com/jgm-2026/DACOD"
+version: "0.1.0"
+date-released: "2026-07-24"
+license: "NOASSERTION"

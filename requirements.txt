@@ -1,0 +1,14 @@
+# Replace versions with those used in the final DACOD environment.
+# Generate an exact environment file from the verified runtime before release.
+
+torch
+torchvision
+numpy
+pandas
+Pillow
+opencv-python
+scipy
+scikit-image
+tqdm
+matplotlib
+PyYAML
