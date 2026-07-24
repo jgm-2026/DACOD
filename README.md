@@ -115,10 +115,10 @@ Add the final verified results from the submitted manuscript here. Do not manual
 
 | Dataset | S-measure | Weighted F-measure | MAE | E-measure |
 |---|---:|---:|---:|---:|
-| CHAMELEON | TBD | TBD | TBD | TBD |
-| CAMO-Test | TBD | TBD | TBD | TBD |
-| COD10K-Test | TBD | TBD | TBD | TBD |
-| NC4K | TBD | TBD | TBD | TBD |
+| CHAMELEON |  0.912 | 0.897 | 0.021 |  0.977 |
+| CAMO-Test |  0.894 |  0.907 |  0.038 |  0.969 |
+| COD10K-Test |  0.902 | 0.875 |  0.018 |  0.982 |
+| NC4K | 0.912 |  0.914 |  0.025 |  0.976 |
 
 ## Paper
 
@@ -127,7 +127,7 @@ The manuscript and citation information will be updated after publication or whe
 ```bibtex
 @article{marcelo2026dacod,
   title   = {DACOD: A Difficulty-Aware Camouflaged Object Detection Framework},
-  author  = {Marcelo, Jinky G. and Others},
+  author = {Marcelo, Jinky and Cordel, Macario and Ilao, Joel},
   journal = {Under review},
   year    = {2026}
 }
