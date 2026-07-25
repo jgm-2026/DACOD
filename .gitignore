@@ -46,7 +46,6 @@ weights/*
 
 # Outputs and logs
 outputs/
-results/
 runs/
 logs/
 wandb/
